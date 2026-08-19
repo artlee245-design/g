@@ -1,0 +1,147 @@
+/* TANAN CBG */
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #fefae0; /* Warm cream background */
+  font-family: 'Verdana', sans-serif;
+  font-size: 22px; /* Malaking font size para madaling basahin */
+  line-height: 1.8;
+  color: #1d3557;
+}
+
+/* KADTONG RED NG CBG SABABAW */
+
+header {
+  background-color: #d90429; 
+  color: #ffffff;
+  padding: 30px 20px;
+  text-align: center;
+  border-bottom: 8px solid #ffb703;
+  animation: pulseGlow 3s infinite ease-in-out; /* Tuloy-tuloy na kulay-glow */
+}
+/* PADAKO SA RED */
+header h1 {
+  font-family: 'Georgia', serif;
+  font-size: 38px;
+  margin: 0 0 10px 0;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+  animation: fadeInUp 0.8s ease-out;
+}
+/* PA OTRO COLOR SA LEARN TO CAL */
+.subtitle {
+  font-size: 24px;
+  margin: 0;
+  font-style: italic;
+  color: #ffdda1;
+  animation: fadeInUp 1s ease-out;
+}
+
+/* MO LAYO ANG MGA BUTTONS */
+nav {
+  margin-top: 25px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  animation: fadeInUp 1.2s ease-out;
+}
+/* COLOR SA MGA BUTTONS */
+nav a {
+  background-color: #023e8a;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 20px;
+  padding: 12px 24px;
+  border-radius: 12px;
+  border: 3px solid #ffffff;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+  
+  /* Smooth transition para sa animation kapag itinapat ang mouse */
+  transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+/* pag idoul nako mouse sa bottons mo lihok siya */
+nav a:hover {
+  background-color: #fb8500;
+  color: #ffffff;
+  transform: translateY(-5px) scale(1.08); /* Aangat at lalaki nang kaunti */
+  box-shadow: 0 8px 15px rgba(0,0,0,0.3);
+}
+
+/* pa gamay sa border */
+
+main {
+  max-width: 850px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+/* pa nindot sa border */
+ .card {
+  padding: 30px;
+  border-radius: 20px;
+  margin-bottom: 30px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1); 
+  
+  /* animation sa babaw */
+  animation: fadeInUp 1.4s ease-out;
+  
+  /* animation sa mga border*/
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* animation sa mga border pag i doul nimo mouse */
+.card:hover {
+  transform: translateY(-4px); /* Bahagyang aangat pag inikot ng mouse */
+  box-shadow: 0 12px 20px rgba(0,0,0,0.18);
+}
+/* yellow na border */
+.card-yellow {
+  background-color: #ffffff;
+  border: 5px solid #ffb703;
+}
+/* green na border */
+.card-green {
+  background-color: #f0fdf4;
+  border: 5px solid #2a9d8f;
+}
+/* font color red */
+.card h2 {
+  font-family: 'Georgia', serif;
+  font-size: 32px;
+  margin-top: 0;
+  color: #d90429;
+  border-bottom: 3px solid #e9c46a;
+  padding-bottom: 8px;
+}
+/* sa c 2026 */
+ .math-list li:hover {
+  color: #e63946;
+  transform: translateX(8px); /* Bahagyang gagalaw pakanan */
+} 
+
+/* uban jod na duha */
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #212529;
+  color: #ffffff;
+  font-size: 18px;
+  margin-top: 40px;
+}
+
+/* 1. KEYFRAME ANIMATIONS (Mga Galaw) */
+
+/* animation */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
